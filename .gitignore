@@ -1,0 +1,7 @@
+/.lake
+/tasks.db
+/tasks.db-shm
+/tasks.db-wal
+*.db
+*.db-shm
+*.db-wal
